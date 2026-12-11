@@ -1,0 +1,50 @@
+GSE10072 Differential Expression & Multiple-Testing Report
+====================================================================
+Samples: 107 total (58 Tumor, 49 Normal)
+Matched subjects (both Tumor & Normal): 33
+Never-smoked subgroup: 16 Tumor vs 15 Normal
+Probes tested: 22,283
+
+Multiple-Testing Impact (Tumor vs Normal, Welch's t-test):
+  Naive p < 0.05                     : 12,061 probes
+  Benjamini-Hochberg FDR q < 0.05    : 11,058 probes
+  Bonferroni p < 2.24e-06          : 4,937 probes
+  BH FDR q < 0.05 & |log2FC| >= 1.0 : 859 probes
+
+Sensitivity Checks:
+  Paired t-test (n=33 pairs), BH FDR < 0.05: 10,309 probes (817 with |log2FC| >= 1.0)
+  Full-cohort FDR+|log2FC|>=1 hits confirmed in paired FDR: 859/859
+  Never-smoked subgroup (16 vs 15), BH FDR < 0.05: 6,498 probes
+  Full-cohort FDR+|log2FC|>=1 hits confirmed in never-smoked FDR: 840/859
+  Smoking effect in Normal lung (Current n=16 vs Never n=15): 4,003 raw p<0.05 -> 440 BH FDR<0.05
+
+Top Up-Regulated Probes (BH FDR < 0.05 & log2FC >= 1.0):
+  209875_s_at  | SPP1         | log2FC= +4.36 | p=1.78e-37 | q=3.97e-34 | paired_q=6.32e-14
+  201577_at    | NME1         | log2FC= +1.75 | p=1.95e-31 | q=6.88e-29 | paired_q=6.32e-13
+  200700_s_at  | KDELR2       | log2FC= +1.42 | p=4.11e-30 | q=1.17e-27 | paired_q=8.02e-14
+  217871_s_at  | MIF          | log2FC= +1.37 | p=8.50e-29 | q=1.80e-26 | paired_q=6.30e-12
+  206499_s_at  | RCC1         | log2FC= +1.01 | p=1.16e-27 | q=1.94e-25 | paired_q=4.16e-12
+  209529_at    | PLPP2        | log2FC= +1.87 | p=2.37e-27 | q=3.62e-25 | paired_q=1.62e-14
+  201013_s_at  | PAICS        | log2FC= +1.67 | p=1.08e-26 | q=1.45e-24 | paired_q=1.17e-11
+  217771_at    | GOLM1        | log2FC= +1.83 | p=1.27e-26 | q=1.67e-24 | paired_q=6.43e-13
+  212353_at    | SULF1        | log2FC= +2.36 | p=2.28e-26 | q=2.91e-24 | paired_q=8.91e-10
+  201231_s_at  | ENO1         | log2FC= +1.08 | p=6.32e-26 | q=7.53e-24 | paired_q=4.29e-12
+
+Top Down-Regulated Probes (BH FDR < 0.05 & log2FC <= -1.0):
+  209074_s_at  | FAM107A      | log2FC= -3.37 | p=6.64e-44 | q=1.48e-39 | paired_q=8.34e-18
+  204396_s_at  | GRK5         | log2FC= -2.39 | p=2.01e-41 | q=2.24e-37 | paired_q=4.79e-15
+  204677_at    | CDH5         | log2FC= -2.62 | p=1.32e-40 | q=9.78e-37 | paired_q=6.09e-16
+  208982_at    | PECAM1       | log2FC= -1.81 | p=3.36e-39 | q=1.87e-35 | paired_q=3.74e-16
+  213103_at    | STARD13      | log2FC= -1.22 | p=5.22e-39 | q=2.33e-35 | paired_q=4.79e-15
+  208981_at    | PECAM1       | log2FC= -1.69 | p=7.22e-39 | q=2.68e-35 | paired_q=2.39e-15
+  210081_at    | AGER         | log2FC= -4.42 | p=4.77e-38 | q=1.52e-34 | paired_q=6.09e-16
+  202112_at    | VWF          | log2FC= -2.26 | p=1.46e-37 | q=3.97e-34 | paired_q=6.09e-16
+  219719_at    | HIGD1B       | log2FC= -1.36 | p=1.71e-37 | q=3.97e-34 | paired_q=3.91e-16
+  203980_at    | FABP4        | log2FC= -3.84 | p=2.25e-37 | q=4.57e-34 | paired_q=6.03e-16
+
+Top Smoking-Associated Probes in Normal Lung (Current vs Never, BH FDR < 0.05):
+  202436_s_at  | CYP1B1       | log2FC= +1.81 | p=3.98e-11 | q=8.87e-07
+  202437_s_at  | CYP1B1       | log2FC= +2.20 | p=3.60e-10 | q=4.02e-06
+  202435_s_at  | CYP1B1       | log2FC= +1.44 | p=8.76e-09 | q=6.51e-05
+  208760_at    | UBE2I        | log2FC= -0.57 | p=1.10e-07 | q=6.11e-04
+  202478_at    | TRIB2        | log2FC= -0.54 | p=4.64e-07 | q=2.07e-03
